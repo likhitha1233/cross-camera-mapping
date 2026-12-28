@@ -12,8 +12,8 @@ python -m crossview run-all --skip-dino   # or: python -m crossview labelsheet
 
 This writes `outputs/labelsheet_broadcast.jpg` and
 `outputs/labelsheet_tacticam.jpg`. Each tile is one track's representative
-(medoid) torso crop, labelled with its track id. Samples are committed in
-`docs/assets/`. The same command writes `outputs/cluster_sheet_<k>.jpg`: one
+(medoid) torso crop, labelled with its track id. The same command writes
+`outputs/cluster_sheet_<k>.jpg`: one
 contact sheet per joint team cluster with the tracks of both views stacked
 together, so you can check that a cluster means the same kit colour in both
 camera views.

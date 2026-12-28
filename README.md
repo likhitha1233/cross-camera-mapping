@@ -60,9 +60,9 @@ Team clustering: joint k-means over both views; joint silhouette = 0.59. Cluster
 Team descriptors (torso HSV medians) from both views are clustered in **one
 joint k-means** (k=3), so cluster id `0` in broadcast is the same kit group as
 cluster id `0` in tacticam. `teams.json` stores that single label space.
-Contact sheets per cluster from both views (written to
-`outputs/cluster_sheet_<k>.jpg`; a small labelsheet sample is in
-`docs/assets/labelsheet_sample.jpg`) showed mixed agreement: cluster 0 is red Liverpool in both views and cluster 1
+Contact sheets per cluster from both views (`outputs/cluster_sheet_<k>.jpg`) and
+the labelsheets (`outputs/labelsheet_<view>.jpg`) showed mixed agreement:
+cluster 0 is red Liverpool in both views and cluster 1
 is cyan/dark staff and goalkeepers in both views, but cluster 2 is white Real
 Madrid players in broadcast while in tacticam it mixes white players with
 yellow-green staff and dark tracks. Because the kit colours cannot be aligned
@@ -206,7 +206,6 @@ caches.
 ├── broadcast.mp4, tacticam.mp4   # input clips (see DATA_NOTICE.md)
 ├── DATA_NOTICE.md, LICENSE
 ├── docs/LABELLING.md             # how to hand-label pairs; labels.csv format
-├── docs/assets/                  # one small labelsheet sample
 ├── pyproject.toml, requirements.txt, requirements-dev.txt
 ├── reports/                      # detection_stats.json, matching.json, metrics.json
 ├── scripts/update_readme_tables.py
