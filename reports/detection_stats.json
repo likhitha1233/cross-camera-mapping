@@ -1,0 +1,89 @@
+{
+  "joint_silhouette": 0.585483,
+  "k_teams": 3,
+  "min_frames": 8,
+  "seed": 0,
+  "team_clustering": "joint k-means over both views",
+  "views": {
+    "broadcast": {
+      "box_area_px_median": 5082.407388,
+      "box_height_px_median": 99.2034,
+      "detections": 1240,
+      "detections_per_frame_max": 13,
+      "detections_per_frame_mean": 9.393939,
+      "detector": {
+        "classes": [
+          0
+        ],
+        "conf": 0.25,
+        "detector": "ultralytics YOLOv8 (COCO 'person')",
+        "device": "cpu",
+        "imgsz": 1920,
+        "min_aspect": 1.2,
+        "min_box_height_px": 30.0,
+        "min_grass_fraction": 0.4,
+        "tracker": "bytetrack.yaml",
+        "weights": "yolov8s.pt"
+      },
+      "fps": 24.81203,
+      "frames": 132,
+      "frames_processed": 132,
+      "frames_without_detections": 7,
+      "height": 1080,
+      "min_frames_used": 8,
+      "team_cluster_sizes": [
+        10,
+        9,
+        20
+      ],
+      "team_silhouette": 0.627054,
+      "track_length_max": 120,
+      "track_length_median": 10.0,
+      "track_length_min": 1,
+      "tracks": 39,
+      "tracks_at_least_min_frames": 22,
+      "video": "broadcast.mp4",
+      "width": 1920
+    },
+    "tacticam": {
+      "box_area_px_median": 1193.020528,
+      "box_height_px_median": 48.656005,
+      "detections": 4879,
+      "detections_per_frame_max": 30,
+      "detections_per_frame_mean": 24.273632,
+      "detector": {
+        "classes": [
+          0
+        ],
+        "conf": 0.25,
+        "detector": "ultralytics YOLOv8 (COCO 'person')",
+        "device": "cpu",
+        "imgsz": 1920,
+        "min_aspect": 1.2,
+        "min_box_height_px": 30.0,
+        "min_grass_fraction": 0.4,
+        "tracker": "bytetrack.yaml",
+        "weights": "yolov8s.pt"
+      },
+      "fps": 24.632353,
+      "frames": 201,
+      "frames_processed": 201,
+      "frames_without_detections": 0,
+      "height": 1080,
+      "min_frames_used": 8,
+      "team_cluster_sizes": [
+        26,
+        17,
+        43
+      ],
+      "team_silhouette": 0.579823,
+      "track_length_max": 201,
+      "track_length_median": 23.5,
+      "track_length_min": 1,
+      "tracks": 86,
+      "tracks_at_least_min_frames": 61,
+      "video": "tacticam.mp4",
+      "width": 1920
+    }
+  }
+}

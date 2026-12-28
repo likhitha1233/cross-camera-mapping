@@ -1,0 +1,40 @@
+{
+  "config": {
+    "conf": 0.25,
+    "device": "cpu",
+    "imgsz": 1920,
+    "min_aspect": 1.2,
+    "min_box_height_px": 30.0,
+    "min_grass_fraction": 0.4,
+    "tracker": "bytetrack.yaml",
+    "weights": "yolov8s.pt"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "opencv-python-headless": "5.1.0.95",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "timm": "1.0.32",
+    "torch": "2.16.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "ultralytics": "8.4.262"
+  },
+  "views": {
+    "broadcast": {
+      "fps": 24.81203,
+      "frames_processed": 132,
+      "frames_with_detections": 125,
+      "rows": 1240,
+      "tracks_seen": 39,
+      "video": "broadcast.mp4"
+    },
+    "tacticam": {
+      "fps": 24.632353,
+      "frames_processed": 201,
+      "frames_with_detections": 201,
+      "rows": 4879,
+      "tracks_seen": 86,
+      "video": "tacticam.mp4"
+    }
+  }
+}
