@@ -6,6 +6,7 @@
 # Note: ultralytics depends on opencv-python. On a headless machine, remove that
 # package afterwards so the headless build is used:
 #   pip uninstall -y opencv-python
+#   pip install --force-reinstall --no-deps opencv-python-headless==5.1.0.95
 torch==2.16.0+cpu
 torchvision==0.29.2+cpu
 ultralytics==8.4.262

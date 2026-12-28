@@ -1,0 +1,8 @@
+# Development and CI requirements: light only, no torch, no network.
+# The package itself declares its runtime dependencies in pyproject.toml.
+pytest==9.2.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
